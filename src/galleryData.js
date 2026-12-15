@@ -39,20 +39,6 @@ export const gallery = [
     thumbHeight: 525
   },
   {
-    id: 11,
-    type: "video",
-    title: "Cardio Machines in Action",
-    alt: "Women training on elliptical cross trainers and exercise bikes in the cardio area at Kore Fitness Club",
-    src: "/gallery/videos/kore-fitness-cardio-machines.mp4",
-    poster: "/gallery/kore-fitness-cardio-machines-poster.webp",
-    thumb: "/gallery/kore-fitness-cardio-machines-poster.webp",
-    width: 478,
-    height: 786,
-    thumbWidth: 478,
-    thumbHeight: 786,
-    duration: 13
-  },
-  {
     id: 2,
     type: "photo",
     title: "Motivation Wall",
