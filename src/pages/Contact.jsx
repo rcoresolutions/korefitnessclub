@@ -44,7 +44,7 @@ export default function Contact() {
         { label: "Days", value: "Friday & Saturday" },
         { label: "Frequency", value: "2 Days a Week" },
         { label: "Friday", value: "5:30 PM - 7:00 PM" },
-        { label: "Saturday", value: "4:30 PM - 6:00 PM" },
+        { label: "Saturday", value: "5:30 PM - 7:00 PM" },
         { label: "Monthly Fee", value: "Rs. 1,500" },
         { label: "Admission Fee", value: "No Admission Fees" }
       ]
