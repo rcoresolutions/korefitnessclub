@@ -32,7 +32,7 @@ export const brand = {
     days: "Friday & Saturday",
     frequency: "2 Days a Week",
     fridayTiming: "5:30 PM - 7:00 PM",
-    saturdayTiming: "4:30 PM - 6:00 PM",
+    saturdayTiming: "5:30 PM - 7:00 PM",
     monthlyCharges: "Rs. 1500",
     admissionFee: "No Admission Fees"
   }
