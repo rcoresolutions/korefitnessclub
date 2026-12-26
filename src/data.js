@@ -158,7 +158,7 @@ export const plans = [
       "Friday & Saturday Classes",
       "2 Days a Week",
       "Friday: 5:30 PM - 7:00 PM",
-      "Saturday: 4:30 PM - 6:00 PM",
+      "Saturday: 5:30 PM - 7:00 PM",
       "No Admission Fees"
     ]
   }
