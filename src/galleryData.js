@@ -149,5 +149,42 @@ export const gallery = [
     height: 1600,
     thumbWidth: 525,
     thumbHeight: 700
+  },
+  
+  {
+    id: 14,
+    type: "photo",
+    title: "Senior Women's Classes",
+    alt: "Senior women participating in fitness and stretching classes at Kore Fitness Club",
+    src: "/gallery/kore-fitness-14-senior-womens-classes.png",
+    thumb: "/gallery/kore-fitness-14-senior-womens-classes.png",
+    width: 853,
+    height: 1280,
+    thumbWidth: 853,
+    thumbHeight: 1280
+  },
+  {
+    id: 15,
+    type: "photo",
+    title: "Gym Facilities",
+    alt: "Ladies gym facilities and workout programs at Kore Fitness Club",
+    src: "/gallery/kore-fitness-15-gym-facilities.webp",
+    thumb: "/gallery/kore-fitness-15-gym-facilities.webp",
+    width: 1283,
+    height: 1600,
+    thumbWidth: 1283,
+    thumbHeight: 1600
+  },
+  {
+    id: 16,
+    type: "photo",
+    title: "Membership Plans & Timings",
+    alt: "Kore Fitness Club ladies gym membership fees and workout timings",
+    src: "/gallery/kore-fitness-16-membership-plans.webp",
+    thumb: "/gallery/kore-fitness-16-membership-plans.webp",
+    width: 1122,
+    height: 1402,
+    thumbWidth: 1122,
+    thumbHeight: 1402
   }
 ];
